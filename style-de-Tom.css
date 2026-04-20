@@ -1,0 +1,76 @@
+body, div {
+	margin: 0;
+	padding: 0;
+}
+body {
+	background-color: beige;
+	font-family: Arial, sans-serif;
+	font-size: 16px;
+}
+img { 
+	float: left; 
+	margin-right: 20px;
+}
+th { width: 200px; }
+ul { list-style-type: square; }
+
+#entete-de-page {
+	padding: 5px;
+	height: 100px;
+	background-color: lightgrey;
+	font-size: 32px;
+	font-weight: bold;
+	font-variant: small-caps;
+	text-align: center;
+}
+#bloc-menu {
+	height: 36px;
+	background-color: steelblue;
+}
+#bloc-menu a {
+	color: white;
+	text-decoration: none;
+}
+#contenu {
+	padding: 10px;
+	background-color: beige;
+	clear: both;
+}
+#pied-de-page {
+	background-color: lightgrey;
+	text-align: center;
+	padding: 10px;
+}    text-decoration: none;  /* Enlève le soulignement */
+    display: block;         /* Rend toute la case cliquable */
+}
+
+#bloc-menu a:hover {
+    background-color: #2980b9; /* Change de bleu quand on survole */
+}
+
+
+#entete-de-page {
+	padding: 10px;
+	height: auto; 
+	background-color: lightgrey;
+	font-size: 32px;
+	font-weight: bold;
+	font-variant: small-caps;
+	text-align: center;
+}
+
+#contenu {
+	padding: 20px;
+	background-color: seagreen;
+    clear: both
+}
+
+#pied-de-page {
+    background-color: lightgrey;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+ul { list-style-type: square; }
